@@ -1,13 +1,13 @@
 {
-    "version": "124113",
+    "version": "123785",
     "description": "A complete, cross-platform solution to record, convert and stream audio and video.",
     "homepage": "https://ffmpeg.org",
     "license": "FDK-AAC",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nanake/ffmpeg-tinderbox/releases/download/build-2026-04-27-22-01-n124113/ffmpeg-N-124113-git-4ea59d566-win64-nonfree-shared.tar.zst",
-            "hash": "fb8a40e48b48bfbb29c456926f65d610ace3455021d75ae34d7c96981f5ed710",
-            "extract_dir": "ffmpeg-N-124113-git-4ea59d566-win64-nonfree-shared"
+            "url": "https://github.com/nanake/ffmpeg-tinderbox/releases/download/build-2026-03-31-21-48-n123785/ffmpeg-N-123785-git-77ff3bcb9-win64-nonfree-shared.tar.zst",
+            "hash": "a62d504f52c478e0e760fda3a329f98d0f0f44292eaf479c519e7b8664a169bf",
+            "extract_dir": "ffmpeg-N-123785-git-77ff3bcb9-win64-nonfree-shared"
         }
     },
     "bin": [
